@@ -1,0 +1,12 @@
+Character
+SkinName = metalh
+DisplayName = Metal#Hedge
+Status = 2
+PlayerText = ^4Metal Hedge^0 can keep up with Sonic in speed, but also has the same difficulty getting around hazards.
+
+^4Ability:^0 Hover
+Double jump to hover as long as jump is held, but he'll lose height if he slows down too much.
+
+^4Ability:^0 Spike Melt
+Touching Spikes will make them break.
+
