@@ -2,11 +2,10 @@ Character
 SkinName = metalh
 DisplayName = Metal#Hedge
 Status = 2
-PlayerText = ^4Metal Hedge^0 can keep up with Sonic in speed, but also has the same difficulty getting around hazards.
+PlayerText = ^4Metal Hedge^0 is a powerful robotic hedgehog built for speed and durability. He can keep up with Sonic's incredible speed, but his heavy metal body makes precision movement and avoiding hazards a challenge.
 
 ^4Ability:^0 Hover
-Double jump to hover as long as jump is held, but he'll lose height if he slows down too much.
+Double jump and hold the jump button to activate Metal Hedge's hover system. He can stay airborne longer, but will slowly lose altitude if he loses too much speed.
 
 ^4Ability:^0 Spike Melt
-Touching Spikes will make them break.
-
+Metal Hedge's advanced metal armor allows him to destroy spikes on contact, making dangerous areas easier to traverse.
